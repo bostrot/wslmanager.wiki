@@ -1,4 +1,4 @@
-# Quick Actions
+# Quick Actions (>v1.4.0)
 
 In the "Quick Actions" tab on the side you can create new command scripts for your distros. Those can be used to quickly set up predefined environments or to do tedious management/updating work faster. As each line is interpreted as a single command you can quickly define routines that work across all your instances.
 
@@ -19,5 +19,14 @@ All in all here is a sample video on how the quick actions work:
 
 https://user-images.githubusercontent.com/7342321/204082323-7b8061b4-8e56-4c32-8ebf-65c6bdec3d0a.mp4
 
+# Use docker image (>v1.5.0)
 
+You can use a rootfs from docker hub as your distro. Simply use the following syntax to specify an image to use:
 
+    dockerhub:image_to_use:tag_to_use
+
+e.g.
+
+    dockerhub:ubuntu:latest
+
+You can find a list of images directly on [Docker Hub](https://hub.docker.com/)
