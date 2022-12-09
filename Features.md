@@ -21,9 +21,11 @@ All in all here is a sample video on how the quick actions work:
 
 https://user-images.githubusercontent.com/7342321/204082323-7b8061b4-8e56-4c32-8ebf-65c6bdec3d0a.mp4
 
+_If you have your own Quick Action that you want to share you can create a PR in this repository: https://github.com/bostrot/wsl-scripts_
+
 # Docker Images
 
-_Since v1.5.0_
+_Not released yet_
 
 You can use a rootfs from docker hub as your distro. Simply use the following syntax to specify an image to use:
 
