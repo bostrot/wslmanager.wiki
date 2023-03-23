@@ -1,4 +1,4 @@
-# Quick Actions
+## Quick Actions
 
 _Since v1.4.0_
 
@@ -23,7 +23,19 @@ https://user-images.githubusercontent.com/7342321/204082323-7b8061b4-8e56-4c32-8
 
 _If you have your own Quick Action that you want to share you can create a PR in this repository: https://github.com/bostrot/wsl-scripts_
 
-# Docker Images
+## Turnkey images
+
+Turnkey images can be used to create instances quickly.
+
+### turnkey_init
+
+Turnkey instances can be inited with `turnkey-init` in console. This will let you choose new passwords for your services.
+
+### fake_systemd
+
+As systemd is not officially supported in WSL (yet) [fake_systemd](https://github.com/bostrot/fake-systemd) is a custom fork from @kvaps specifically for WSL so that Turnkey services will actually startup when opening the instance.
+
+## Docker Images
 
 _Not released yet_
 
