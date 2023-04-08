@@ -37,7 +37,7 @@ As systemd is not officially supported in WSL (yet) [fake_systemd](https://githu
 
 ## Docker Images
 
-_Not released yet_
+_Since v1.7.0_
 
 You can use a rootfs from docker hub as your distro. Simply use the following syntax to specify an image to use:
 
