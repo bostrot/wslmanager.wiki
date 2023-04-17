@@ -1,10 +1,10 @@
-### Welcome to the "WSL Manager" Wiki! 🐧🖥️
+### Welcome to the WSL Manager Wiki! 🐧🖥️
 
 WSL2 Distro Manager is an open-source project that simplifies the management of Linux distributions in Windows Subsystem for Linux 2 (WSL2). It allows users to easily install, remove, and update their Linux distributions and provides a simple command-line interface for managing them.
 
 This Wiki provides information on how to use WSL2 Distro Manager and includes resources for troubleshooting issues, requesting new features, and requesting new Linux distributions to be added to the tool.
 
-### Categories:
+### Categories
 
 📥 [Installation and Setup](https://github.com/bostrot/wsl2-distro-manager#-install): This category includes information on how to install and set up WSL2 Distro Manager on your Windows machine.
 
@@ -12,7 +12,7 @@ This Wiki provides information on how to use WSL2 Distro Manager and includes re
 
 🔧 [Troubleshooting](https://github.com/bostrot/wsl2-distro-manager/issues): This category includes resources for resolving common issues with WSL2 Distro Manager, such as errors during installation or updating.
 
-### Requests:
+### Requests
 
 🐛 [Bugs](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=bug%2Cneeds+triage&template=bug_report.yml&title=%5BBUG%5D+%3Ctitle%3E): If you encounter any bugs or issues while using WSL2 Distro Manager, please report them on this page so that they can be addressed by the development team.
 
