@@ -20,4 +20,8 @@ This Wiki provides information on how to use WSL2 Distro Manager and includes re
 
 📦 [Distro Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=distro+request&template=distro-request.yml&title=%5BDISTRO%5D+%3Ctitle%3E): If you would like to see a new Linux distribution added to WSL2 Distro Manager, please submit a request on this page.
 
+### Extra
+
 We hope that this Wiki provides useful information for using and contributing to WSL2 Distro Manager. If you have any questions or feedback, please don't hesitate to reach out to the development team. Thank you for using WSL2 Distro Manager! 🙌
+
+You can also join our [Discord community](https://discord.gg/fY5uE5WRTP)!
