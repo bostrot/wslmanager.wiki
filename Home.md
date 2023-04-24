@@ -14,7 +14,7 @@ This Wiki provides information on how to use WSL2 Distro Manager and includes re
 
 ### Requests
 
-🐛 [Bugs](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=bug%2Cneeds+triage&template=bug_report.yml&title=%5BBUG%5D+%3Ctitle%3E): If you encounter any bugs or issues while using WSL2 Distro Manager, please report them on this page so that they can be addressed by the development team.
+🐛 [Bugs and Issues](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=bug%2Cneeds+triage&template=bug_report.yml&title=%5BBUG%5D+%3Ctitle%3E): If you encounter any bugs or issues while using WSL2 Distro Manager, please report them on this page so that they can be addressed by the development team.
 
 💡 [Feature Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=feature&template=feature_request.yml&title=%5BFEATURE%5D+%3Ctitle%3E): If you have any ideas for new features or improvements for WSL2 Distro Manager, please share them on this page.
 
