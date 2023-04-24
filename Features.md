@@ -27,11 +27,11 @@ _If you have your own Quick Action that you want to share you can create a PR in
 
 Turnkey images can be used to create instances quickly.
 
-### turnkey_init
+**turnkey_init**
 
 Turnkey instances can be inited with `turnkey-init` in console. This will let you choose new passwords for your services.
 
-### fake_systemd
+**fake_systemd**
 
 As systemd is not officially supported in WSL (yet) [fake_systemd](https://github.com/bostrot/fake-systemd) is a custom fork from @kvaps specifically for WSL so that Turnkey services will actually startup when opening the instance.
 
