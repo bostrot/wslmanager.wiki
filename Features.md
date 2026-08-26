@@ -121,7 +121,7 @@ Optional fields let you pin a partition number, filesystem type (e.g. `ext4`), a
 | --- | --- |
 | **General Settings** | Default distro/data locations, editor, terminal, VS Code command, [Remote WSL over SSH](Remote-WSL), and app language |
 | **Docker Settings** | Docker registry mirror and repository used for [Docker images](#docker-images) |
-| **Bring Your Own AI Key** *(BETA, Pro)* | Your own OpenAI-compatible API key for AI Chat — see [Pro Version](Pro-Version#ai-chat-byok) |
+| **Bring Your Own AI Key** *(BETA, Pro)* | Your own OpenAI-compatible API key — **required** for AI Chat and the other AI assistant features; the app hosts no AI service. See [Pro Version](Pro-Version#ai-chat-byok) |
 | **MCP Server (WSL API)** *(BETA, Pro)* | Expose WSL to AI agents — see [MCP Server](MCP-Server) |
 | **Sync Settings** | Sync a distro between machines over your network |
 | **Global Configuration** | Writes to `.wslconfig`: memory, processors, swap, networking mode, firewall, DNS, nested virtualization, and more |

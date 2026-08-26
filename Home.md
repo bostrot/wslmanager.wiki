@@ -16,7 +16,7 @@
 
 🌐 **[Remote WSL over SSH](Remote-WSL)** — manage WSL on another Windows machine from this app.
 
-💎 **[Free vs Pro](Pro-Version)** — what's free, what's Pro, and how the one-time purchase works.
+💎 **[Free vs Pro](Pro-Version)** — what's free, what's Pro, how the one-time purchase works, and why the AI features need your own API key.
 
 🔧 **[Troubleshooting](Troubleshooting)** — common problems and how to fix them.
 

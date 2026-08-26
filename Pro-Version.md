@@ -13,12 +13,26 @@ Pro adds the AI-related extras. It is a **one-time purchase on the Microsoft Sto
 | Manage WSL distros locally | ✅ | ✅ |
 | Snippets, templates, mount, sync | ✅ | ✅ |
 | Remote WSL over SSH | ✅ | ✅ |
-| AI Configuration Assistant | — | ✅ |
-| Smart Recommendations | — | ✅ |
-| Script Generation | — | ✅ |
-| Error Diagnosis | — | ✅ |
+| AI Configuration Assistant * | — | ✅ |
+| Smart Recommendations * | — | ✅ |
+| Script Generation * | — | ✅ |
+| Error Diagnosis * | — | ✅ |
 | [AI Workspace](AI-Workspace) | — | ✅ |
 | [MCP Server](MCP-Server) | — | ✅ |
+
+> \* **There is no AI service behind this app.** The starred features are the
+> in-app AI Chat assistant, and they run on **your own OpenAI-compatible API
+> key** — see [AI Chat (BYOK)](#ai-chat-byok) below. Nothing is hosted on our
+> side, there is no quota, and no requests pass through anyone else's servers.
+> You pay your provider directly, or point the app at a local model and pay
+> nothing at all.
+>
+> Buying Pro unlocks the features in the app. It does not buy AI credits.
+
+[AI Workspace](AI-Workspace) works differently again: it installs and runs
+agents (Hermes Agent, OpenClaw, Open WebUI) **inside a WSL distro on your own
+machine**. Whatever those tools need — a model, a key of their own — is
+configured in them, not here.
 
 ## How to get Pro
 
@@ -30,9 +44,9 @@ The build published on GitHub Releases is the same code, free, with the Pro feat
 
 ## Already bought the app earlier?
 
-If you purchased before the Pro version existed, you already have Pro — the Store install unlocks it automatically.
+If you purchased the app before the Pro version existed, the Store install unlocks Pro automatically — there is nothing to claim and no email to enter. Open **License** in the sidebar and it will read *Pro Plan*.
 
-If you're running the **GitHub build** instead, open **Upgrade to Pro** and use the thank-you card: enter the email you purchased with and click **Claim Lifetime Pro**. It's an honour-system claim (there's no way to verify Store purchases from inside the app), and it's permanent. This claim window closes in November 2026.
+If it still says *Free Plan*, you are most likely running the GitHub Releases build rather than the Store one. Install it from the Store with the Microsoft account you bought it with.
 
 ## AI Chat (BYOK)
 
