@@ -1,37 +1,27 @@
 ### Welcome to the WSL Manager Wiki! 🐧🖥️
 
-**WSL Distro Manager** is an open-source desktop app for Windows that makes managing your WSL2 Linux distributions simple: create, copy, move, back up and clean up instances, run saved command snippets across them, mount disks, and — new in the latest version — run local AI tooling and expose your WSL environment to AI agents.
+WSL2 Distro Manager is an open-source project that simplifies the management of Linux distributions in Windows Subsystem for Linux 2 (WSL2). It allows users to easily install, remove, and update their Linux distributions and provides a simple command-line interface for managing them.
 
-![Home screen](images/01-home.png)
+This Wiki provides information on how to use WSL2 Distro Manager and includes resources for troubleshooting issues, requesting new features, and requesting new Linux distributions to be added to the tool.
 
-### Getting started
+### Categories
 
-📥 **[Installation and Setup](https://github.com/bostrot/wsl2-distro-manager#-install)** — install from the Microsoft Store, winget, Scoop, or grab a portable build from [Releases](https://github.com/bostrot/wsl2-distro-manager/releases).
+📥 [Installation and Setup](https://github.com/bostrot/wsl2-distro-manager#-install): This category includes information on how to install and set up WSL2 Distro Manager on your Windows machine.
 
-💻 **[Features](Features)** — what the app can do, page by page, with screenshots.
+💻 [Usage and Commands](https://github.com/bostrot/wsl2-distro-manager/wiki/Features): This category includes information on how to use WSL2 Distro Manager to manage your Linux distributions.
 
-🤖 **[AI Workspace](AI-Workspace)** — run Hermes Agent, OpenClaw and Open WebUI in a dedicated, isolated WSL distro.
+🔧 [Troubleshooting](https://github.com/bostrot/wsl2-distro-manager/issues): This category includes resources for resolving common issues with WSL2 Distro Manager, such as errors during installation or updating.
 
-🔌 **[MCP Server](MCP-Server)** — let Claude Desktop and other MCP clients list your distros, run commands, and drive real terminal sessions.
+### Requests
 
-🌐 **[Remote WSL over SSH](Remote-WSL)** — manage WSL on another Windows machine from this app.
+🐛 [Bugs and Issues](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=bug%2Cneeds+triage&template=bug_report.yml&title=%5BBUG%5D+%3Ctitle%3E): If you encounter any bugs or issues while using WSL2 Distro Manager, please report them on this page so that they can be addressed by the development team.
 
-💎 **[Free vs Pro](Pro-Version)** — what's free, what's Pro, how the one-time purchase works, and why the AI features need your own API key.
+💡 [Feature Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=feature&template=feature_request.yml&title=%5BFEATURE%5D+%3Ctitle%3E): If you have any ideas for new features or improvements for WSL2 Distro Manager, please share them on this page.
 
-🔧 **[Troubleshooting](Troubleshooting)** — common problems and how to fix them.
-
-### Requests and feedback
-
-🐛 [Bugs and Issues](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=bug%2Cneeds+triage&template=bug_report.yml&title=%5BBUG%5D+%3Ctitle%3E) — if something breaks, please report it. Beta-flagged features especially benefit from this.
-
-💡 [Feature Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=feature&template=feature_request.yml&title=%5BFEATURE%5D+%3Ctitle%3E)
-
-📦 [Distro Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=distro+request&template=distro-request.yml&title=%5BDISTRO%5D+%3Ctitle%3E) — ask for a distro to be added to the built-in download list.
-
-🌍 **Translations** — the app ships in 9 languages (English, German, Spanish, Hungarian, Japanese, Portuguese, Turkish, Simplified & Traditional Chinese). Contributions are very welcome: add a `lib/i18n/<locale>.json` containing every key from `en.json`, then register the locale in `lib/components/constants.dart`.
+📦 [Distro Requests](https://github.com/bostrot/wsl2-distro-manager/issues/new?assignees=bostrot&labels=distro+request&template=distro-request.yml&title=%5BDISTRO%5D+%3Ctitle%3E): If you would like to see a new Linux distribution added to WSL2 Distro Manager, please submit a request on this page.
 
 ### Extra
 
-The app is and stays **open source**. If it's useful to you, a ⭐ on the repo or a [sponsorship](https://github.com/sponsors/bostrot) helps a lot.
+We hope that this Wiki provides useful information for using and contributing to WSL2 Distro Manager. If you have any questions or feedback, please don't hesitate to reach out to the development team. Thank you for using WSL2 Distro Manager! 🙌
 
 You can also join our [Discord community](https://discord.gg/fY5uE5WRTP)!

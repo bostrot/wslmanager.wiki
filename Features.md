@@ -1,160 +1,50 @@
-# Features
+## Quick Actions
 
-A tour of the app, page by page. Features marked **BETA** in the UI are new and still settling — they work, but expect rough edges and please [report anything odd](https://github.com/bostrot/wsl2-distro-manager/issues).
+_Since v1.4.0_
 
-- [Managing instances](#managing-instances)
-- [Creating an instance](#creating-an-instance)
-- [Snippets (Quick Actions)](#snippets-quick-actions)
-- [Templates](#templates)
-- [Mount Disk](#mount-disk)
-- [Settings](#settings)
-- [Turnkey images](#turnkey-images)
-- [Docker images](#docker-images)
+In the "Quick Actions" tab on the side you can create new command scripts for your distros. Those can be used to quickly set up predefined environments or to do tedious management/updating work faster. As each line is interpreted as a single command you can quickly define routines that work across all your instances.
 
-See also: **[AI Workspace](AI-Workspace)** · **[MCP Server](MCP-Server)** · **[Remote WSL](Remote-WSL)** · **[Free vs Pro](Pro-Version)**
+_Note: If you want a deeper understanding on how they are executed in your WSL instances you can check this method: [lib/components/api.dart#L347](https://github.com/bostrot/wsl2-distro-manager/blob/main/lib/components/api.dart#L372)_
 
----
+Currently, each command has a 15-second timeout. Anything that will take longer without producing any output at all might not show up in the console but might still be executed by the instance.
 
-## Managing instances
+Here is a little example of a Quick Setting named "Test". (Go to "Quick Actions" -> "New Quick Action"):
 
-The Home page lists every WSL distro on your machine with its current size. Click the chevron on the right of an entry to reveal its actions.
+    apt-get update
+    apt-get install python
 
-![Instance actions](images/02-distro-actions.png)
+    echo "test" > /tmp/testfile
 
-From left to right, the actions are:
+You can execute this now by clicking on any of your distros settings, then on "Execute Quick Action" -> "Test".
 
-| Action | What it does |
-| --- | --- |
-| **Open in Explorer** | Opens the distro's filesystem in Windows Explorer |
-| **Open terminal** | Starts a shell in the distro (uses your configured terminal, default `wt.exe`) |
-| **Open in VS Code** | Launches VS Code attached to the distro |
-| **Copy** | Duplicates the instance under a new name |
-| **Move** | Relocates the instance's disk to another folder |
-| **Run snippet** | Executes one of your saved [snippets](#snippets-quick-actions) inside the distro |
-| **Delete** | Unregisters the distro (irreversible — export first if unsure) |
-| **Settings** | Per-instance settings: default user, `wsl.conf` values, and more |
-
-The ▶ / ⏹ button at the left of each row starts or stops the instance.
-
-> **Moving instances is safe by design.** A move exports the distro, verifies the export is a plausible size, and only then unregisters and re-imports it. If anything fails in between, the app leaves recovery markers and tells you exactly where your exported data is — it will never delete the original without a verified export.
-
----
-
-## Creating an instance
-
-**Add an Instance** opens the creation dialog.
-
-![Create a new instance](images/10-add-instance.png)
-
-Pick a **Source Type**:
-
-- **Download from Repo** — pick a distro from the built-in list (Debian, Ubuntu, Alpine, Kali, and more)
-- **Turnkey Linux (LXC)** — see [Turnkey images](#turnkey-images)
-- **Local RootFS File** — import a `.tar.gz` rootfs you already have
-- **Docker Image** — see [Docker images](#docker-images)
-- **Import VHDX** — attach an existing virtual disk
-
-Optionally set a custom install path and have the app create a default (non-root) user — the latter works on Debian/Ubuntu-based images.
-
----
-
-## Snippets (Quick Actions)
-
-_Since v1.4.0 (previously called "Quick Actions")_
-
-Snippets are small command scripts you can run inside any instance — handy for setting up a predefined environment or doing repetitive maintenance across several distros at once.
-
-![Snippets](images/08-snippets.png)
-
-Each line is interpreted as a single command, so you can define routines that work across all your instances. Create one with **Add a snippet**, or pull in ready-made ones with **Add Community snippets**.
-
-A snippet named "Test" might look like:
-
-```bash
-apt-get update
-apt-get install python
-
-echo "test" > /tmp/testfile
-```
-
-Run it from any distro's action row → **Run snippet** → *Test*.
-
-> Each command currently has a 15-second timeout. Anything that runs longer without producing output may not show up in the console, though it will still be executed by the instance.
-
-Here's a short video of the workflow:
+All in all here is a sample video on how the quick actions work:
 
 https://user-images.githubusercontent.com/7342321/204082323-7b8061b4-8e56-4c32-8ebf-65c6bdec3d0a.mp4
 
-_Want to share a snippet? Open a PR at [bostrot/wsl-scripts](https://github.com/bostrot/wsl-scripts)._
-
----
-
-## Templates
-
-Templates let you snapshot a configured instance and stamp out new ones from it — much faster than repeating a fresh install plus setup every time.
-
-![Templates](images/09-templates.png)
-
-Create a template from an existing distro, then use it as the source when creating new instances.
-
----
-
-## Mount Disk
-
-Attach a physical disk, a VHD image, or unmount something you previously attached.
-
-![Mount Disk](images/11-mount-disk.png)
-
-- **Physical Disk** — pick a drive detected on your system
-- **VHD Image** — mount a `.vhd`/`.vhdx` file
-- **Unmount** — detach a previously mounted disk
-
-Optional fields let you pin a partition number, filesystem type (e.g. `ext4`), and mount options. **Bare** attaches the disk to WSL without mounting a filesystem, which is what you want if you plan to handle mounting yourself inside Linux.
-
----
-
-## Settings
-
-![Settings](images/04-settings.png)
-
-| Section | Contents |
-| --- | --- |
-| **General Settings** | Default distro/data locations, editor, terminal, VS Code command, [Remote WSL over SSH](Remote-WSL), and app language |
-| **Docker Settings** | Docker registry mirror and repository used for [Docker images](#docker-images) |
-| **Bring Your Own AI Key** *(BETA, Pro)* | Your own OpenAI-compatible API key — **required** for AI Chat and the other AI assistant features; the app hosts no AI service. See [Pro Version](Pro-Version#ai-chat-byok) |
-| **MCP Server (WSL API)** *(BETA, Pro)* | Expose WSL to AI agents — see [MCP Server](MCP-Server) |
-| **Sync Settings** | Sync a distro between machines over your network |
-| **Global Configuration** | Writes to `.wslconfig`: memory, processors, swap, networking mode, firewall, DNS, nested virtualization, and more |
-| **Experimental Settings** | WSL's own experimental flags: auto memory reclaim, sparse VHD, DNS tunneling, ignored ports, etc. |
-
-Changing the **language** requires an app restart to take effect. **Stop WSL** shuts down the whole WSL subsystem; **Edit .wslconfig directly** opens the raw config in your editor.
-
----
+_If you have your own Quick Action that you want to share you can create a PR in this repository: https://github.com/bostrot/wsl-scripts_
 
 ## Turnkey images
 
-[Turnkey Linux](https://www.turnkeylinux.org/) images can be used to create instances quickly.
+Turnkey images can be used to create instances quickly.
 
-**turnkey-init** — Turnkey instances can be initialised by running `turnkey-init` in the console. This lets you choose new passwords for the bundled services.
+**turnkey_init**
 
-**fake_systemd** — as systemd isn't officially supported in WSL, [fake_systemd](https://github.com/bostrot/fake-systemd) (a fork from @kvaps adapted for WSL) makes Turnkey services actually start when you open the instance.
+Turnkey instances can be inited with `turnkey-init` in console. This will let you choose new passwords for your services.
 
----
+**fake_systemd**
 
-## Docker images
+As systemd is not officially supported in WSL (yet) [fake_systemd](https://github.com/bostrot/fake-systemd) is a custom fork from @kvaps specifically for WSL so that Turnkey services will actually startup when opening the instance.
+
+## Docker Images
 
 _Since v1.7.0_
 
-You can use a rootfs from Docker Hub as your distro. Choose **Docker Image** as the source type, or type the reference directly:
+You can use a rootfs from docker hub as your distro. Simply use the following syntax to specify an image to use:
 
-```
-dockerhub:image_to_use:tag_to_use
-```
+    dockerhub:image_to_use:tag_to_use
 
-for example:
+e.g.
 
-```
-dockerhub:ubuntu:latest
-```
+    dockerhub:ubuntu:latest
 
-Browse available images on [Docker Hub](https://hub.docker.com/). You can point the app at a different registry or a pull-through mirror under **Settings → Docker Settings**.
+You can find a list of images directly on [Docker Hub](https://hub.docker.com/)
