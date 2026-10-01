@@ -138,7 +138,7 @@ command; anything you need to survive it belongs in a volume.
 
 `wslc` accepts Docker's spellings as aliases (`ps`, `logs`, `inspect`, `stop`,
 `volume ls`, `network ls`, `rm --force`, `--version`), so almost nothing about
-the screen changes when it is the active engine. Three differences are worth
+the screen changes when it is the active engine. A few differences are worth
 knowing if you also use the CLI directly:
 
 - **`--format` is a vocabulary, not a template language.** It takes `json` or
