@@ -27,6 +27,8 @@ On top of that come saved command snippets, one-click service recipes, disk moun
 
 🔌 **[MCP Server](v2-MCP-Server)** — let Claude Desktop, Claude Code, opencode and other MCP clients drive your WSL distros or VMs.
 
+📦 **[Containers](v2-Containers)** — Docker, Podman and WSL's own built-in container engine in one list (experimental).
+
 🌐 **[Remote WSL over SSH](v2-Remote-WSL)** — manage WSL on another Windows machine from this app (works from a Mac, too).
 
 💎 **[Free vs Pro](v2-Pro-Version)** — what's free, what's Pro, how the one-time purchase works on each platform, and why the AI features need your own credentials.

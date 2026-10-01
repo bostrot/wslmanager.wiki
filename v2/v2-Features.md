@@ -17,7 +17,7 @@ This page describes the **Windows** build. On a Mac the same screens manage virt
 - [Turnkey images](#turnkey-images)
 - [Docker images](#docker-images)
 
-See also: **[AI Assistant](v2-AI-Assistant)** · **[AI Workspace](v2-AI-Workspace)** · **[MCP Server](v2-MCP-Server)** · **[Remote WSL](v2-Remote-WSL)** · **[Free vs Pro](v2-Pro-Version)**
+See also: **[AI Assistant](v2-AI-Assistant)** · **[AI Workspace](v2-AI-Workspace)** · **[MCP Server](v2-MCP-Server)** · **[Remote WSL](v2-Remote-WSL)** · **[Containers](v2-Containers)** · **[Free vs Pro](v2-Pro-Version)**
 
 ---
 

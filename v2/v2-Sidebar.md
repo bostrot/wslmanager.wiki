@@ -5,6 +5,7 @@ These pages describe the **next release** (`beta` → 1.12), including the macOS
 * **[Home](v2-Home)**
 * [Features](v2-Features)
 * [macOS](v2-macOS)
+* [Containers](v2-Containers) *(experimental)*
 
 **AI features (Pro)**
 * [AI Assistant](v2-AI-Assistant)
