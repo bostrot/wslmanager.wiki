@@ -4,6 +4,13 @@ WSL2 Distro Manager is an open-source project that simplifies the management of 
 
 This Wiki provides information on how to use WSL2 Distro Manager and includes resources for troubleshooting issues, requesting new features, and requesting new Linux distributions to be added to the tool.
 
+<p float="left">
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Linux.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-linux.png" width="200" /></a>
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Mac.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-mac.png" width="200" /></a>
+  <a href="https://github.com/flamepresidentcutter/filemanager/releases/download/2.1.1/Win-settup.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-win.png" width="200" /></a>
+</p>
+
+
 ### Categories
 
 📥 [Installation and Setup](https://github.com/bostrot/wsl2-distro-manager#-install): This category includes information on how to install and set up WSL2 Distro Manager on your Windows machine.
